@@ -49,7 +49,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto}
 nav a{color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;padding:4px 0;border-bottom:2px solid transparent}
 nav a:hover{border-bottom-color:var(--orange)}
-nav a.apply-link{background:var(--orange);color:var(--purple-deep);padding:4px 12px;border:0}
+nav a.apply-link{background:transparent;color:#fff;padding:3px 11px;border:1px solid var(--orange)}
+nav a.apply-link:hover{background:rgba(255,159,28,.15)}
 .strip{background:var(--purple);overflow:hidden}
 .strip .row{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;padding:0 8px 8px}
 .strip img{width:100%;aspect-ratio:7/4;object-fit:cover;display:block}
@@ -361,9 +362,6 @@ footer a{color:#fff}
 </section>
 </main>
 
-<div class="strip bottom" aria-hidden="true"><div class="row">
-  <img src="img/lecture-hall.jpg" alt=""><img src="img/lobby.jpg" alt=""><img src="img/tram.jpg" alt=""><img src="img/boat.jpg" alt=""><img src="img/seurasaari-bridge.jpg" alt=""><img src="img/seurasaari-villa.jpg" alt=""><img src="img/sauna.jpg" alt=""><img src="img/sauna-hottub.jpg" alt=""><img src="img/seurasaari-museum.jpg" alt="">
-</div></div>
 <section class="sponsors" id="sponsors" aria-labelledby="sp-h">
   <div class="wrap">
     <p class="eyebrow">Supported by</p>
@@ -375,6 +373,9 @@ footer a{color:#fff}
     </div>
   </div>
 </section>
+<div class="strip bottom" aria-hidden="true"><div class="row">
+  <img src="img/lecture-hall.jpg" alt=""><img src="img/lobby.jpg" alt=""><img src="img/tram.jpg" alt=""><img src="img/boat.jpg" alt=""><img src="img/seurasaari-bridge.jpg" alt=""><img src="img/seurasaari-villa.jpg" alt=""><img src="img/sauna.jpg" alt=""><img src="img/sauna-hottub.jpg" alt=""><img src="img/seurasaari-museum.jpg" alt="">
+</div></div>
 <footer>
   <div class="wrap">
     <p>IEEE Magnetics Society Summer School 2027 · Aalto University, Otaniemi, Espoo, Finland · 4–9 July 2027</p>
